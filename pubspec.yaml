@@ -1,0 +1,40 @@
+name: qr_motion_tracker
+description: QR Code Motion Tracking App with Flutter
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  get: ^4.6.6
+  
+  # Responsive UI
+  sizer: ^2.0.15
+  
+  # QR Code Detection
+  mobile_scanner: ^3.5.5
+  
+  # Charts
+  fl_chart: ^0.66.0
+  
+  # Camera
+  camera: ^0.10.5+7
+  
+  # Permissions
+  permission_handler: ^11.1.0
+  
+  # UI
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
